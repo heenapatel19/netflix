@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Netflix Browse</title>
+
+<link rel="stylesheet" href="browse.css">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<div class="logo">
+NETFLIX
+</div>
+
+<div class="nav-right">
+
+<input
+type="text"
+id="search"
+placeholder="Search Movies..."
+>
+
+<button onclick="logout()">
+Logout
+</button>
+
+</div>
+
+</nav>
+
+<section>
+
+<h2>Trending Now</h2>
+
+<div id="movieContainer" class="movie-row">
+
+</div>
+
+</section>
+
+<section>
+
+<h2>My List</h2>
+
+<div id="myList" class="movie-row">
+
+</div>
+
+</section>
+
+<script src="movies.js"></script>
+
+</body>
+</html>
